@@ -1,0 +1,284 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face{
+    src: url('PlusJakartaSans-ExtraBold.ttf');
+    font-family: sans-extra-bold;
+}
+
+@font-face{
+    src: url('PlusJakartaSans-Medium.ttf');
+    font-family: sans-medium;
+}
+
+body{
+    width: 100%;
+    display: flex;
+    height: 100dvh;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(205, 33%, 90%);
+}
+
+.main-container{
+    width: 600px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.notification-container{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.notification-box{
+    width: 210px;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    font-family: sans-extra-bold;
+    align-items: center;
+}
+
+#numNotification{
+    width: 40px;
+    height: 35px;
+    font-size: 1.2rem;
+    border-radius: 7px;
+    background-color: hsl(219, 85%, 26%);
+    color: white;
+    font-family: sans-extra-bold;
+    border: 0;
+}
+
+.notification-container h4{
+    font-family: sans-medium;
+    font-size: 0.9rem;
+    cursor: pointer;
+    color: hsl(219, 14%, 63%);
+}
+
+.box-item{
+    width: 100%;
+    cursor: pointer;
+    padding: 10px 15px 10px 15px;
+    border-radius: 10px;
+    background-color: hsl(210, 60%, 98%);
+    display: flex;
+    margin-top: 10px;
+    gap: 15px;
+    position: relative;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.box-item h6{
+    color: hsl(219, 14%, 63%);
+    font-weight: lighter;
+    font-family: sans-medium;
+    font-size: 0.8rem;
+}
+
+.client-name{
+    font-family: sans-extra-bold;
+    font-size: 0.8rem;
+    font-weight: bolder;
+    transition: 1.5s ease-out;
+}
+
+.client-name:hover{
+    color: hsl(219, 85%, 26%);
+}
+
+.light-gray-text{
+    font-family: sans-medium;
+    color: hsl(219, 14%, 63%);
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.dark-gray-text{
+    font-family: sans-extra-bold;
+    color: hsl(219, 12%, 42%);
+    font-weight: bolder;
+    font-size: 0.8rem;
+}
+
+.dark-blue-text{
+    font-family: sans-extra-bold;
+    color: hsl(219, 85%, 26%);
+    font-weight: bolder;
+    font-size: 0.8rem;
+}
+
+.red-light{
+    width: 8px;
+    height: 8px;
+    border: 0;
+    border-radius: 4px;
+    background-color: hsl(1, 90%, 64%);
+}
+
+#message-box{
+    margin: 10px 20px 20px 75px;
+    width: 85%;
+    border: 1px solid gray;
+    height: 80px;
+    display: none;
+    font-size: 0.8rem;
+    font-family: sans-medium;
+    font-weight: lighter;
+    color: hsl(219, 12%, 42%);
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.chess-image{
+    transition: 1.5s linear;
+    position: absolute;
+    right: 10px;
+}
+
+.chess-image:hover{
+    border-radius: 10px;
+    border: 3px solid hsl(219, 14%, 63%);
+}
+
+@media screen and (min-width: 375px) {    
+    .main-container{
+        width: 100%;
+        border-radius: 0px;
+        padding: 15px;
+    }
+    
+    .notification-container{
+        display: flex;
+        margin-bottom: 10px;
+    }
+    
+    .notification-box{
+        width: 190px;
+    }
+
+    .notification-box h2{
+        font-size: 1.4rem;
+    }
+    
+    #numNotification{
+        width: 38px;
+        height: 30px;
+        font-size: 1rem;
+    }
+    
+    .notification-container h4{
+        font-family: sans-medium;
+        font-size: 0.9rem;
+    }
+    
+    .box-item{
+        cursor: pointer;
+        padding: 10px 15px 10px 15px;
+        border-radius: 5px;
+    }
+    
+    .box-item h6{
+        margin-top: 3px;
+        font-weight: bold;
+        font-size: 0.7rem;
+    }
+    
+    .client-name{
+        font-family: sans-extra-bold;
+        font-size: 0.8rem;
+        font-weight: bolder;
+        transition: 1.5s ease-out;
+    }
+    
+    .red-light{
+        width: 7px;
+        height: 7px;
+    }
+    
+    #message-box{
+        margin: 5px 20px 10px 70px;
+        width: 75%;
+        height: 115px;
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+    
+    .chess-image{
+        width: 30px;
+        transition: 1.5s linear;
+        position: absolute;
+        top: 15px;
+        right: 10px;
+    }
+}
+
+@media screen and (max-width: 1600px) {
+    .main-container{
+        width: 630px;
+        border-radius: 10px;
+        padding: 20px;
+    }
+    
+    .notification-container{
+        display: flex;
+        margin-bottom: 15px;
+    }
+    
+    #numNotification{
+        width: 35px;
+    }
+    
+    .notification-container h4{
+        font-size: 1rem;
+        font-weight: lighter;
+    }
+    
+    .box-item{
+        cursor: pointer;
+        padding: 10px 15px 10px 15px;
+        margin-bottom: 10px;
+    }
+    
+    .box-item h6{
+        margin-top: 5px;
+        font-weight: bold;
+        font-size: 0.8rem;
+    }
+    
+    .client-name{
+        font-size: 0.9rem;
+    }
+    
+    .red-light{
+        width: 8px;
+        height: 8px;
+        border-radius: 4px;
+    }
+    
+    #message-box{
+        margin: -5px 20px 10px 70px;
+        font-size: 1rem;
+        padding: 10px;
+    }
+    
+    .chess-image{
+        width: 35px;
+        transition: 1.5s linear;
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+}
+
