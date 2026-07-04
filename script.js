@@ -1,4 +1,4 @@
-let boxItem = document.getElementsByClassName('box-item');
+const boxItem = document.getElementsByClassName('box-item');
 let redLight = document.getElementsByClassName('red-light');
 let messageBox = document.getElementById('message-box');
 let clientName = document.getElementsByClassName('client-name');
@@ -25,7 +25,7 @@ function trigger(){
             
             numNotification.textContent = notifications(boxArray.length);
 
-            if(clientName[i].innerHTML == 'Rizky Hasanuddin'){
+            if(clientName[i].innerHTML === 'Rizky Hasanuddin'){
                 messageBox.style.display = 'block';
                 console.log(clientName[i].innerHTML)
             }
