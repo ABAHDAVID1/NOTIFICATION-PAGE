@@ -1,5 +1,5 @@
 const boxItem = document.getElementsByClassName('box-item');
-let redLight = document.getElementsByClassName('red-light');
+const redLight = document.getElementsByClassName('red-light');
 let messageBox = document.getElementById('message-box');
 let clientName = document.getElementsByClassName('client-name');
 
